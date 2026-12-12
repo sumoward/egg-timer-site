@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf7ed">
+  <meta name="description" content="One good egg. A timer for every kind of day. Explore Brian's Egg, exactly collection for Chrome, Android, and the apps coming next.">
+  <meta property="og:title" content="Egg, exactly. A little collection for better breakfasts.">
+  <meta property="og:description" content="Soft in 6. Jammy in 8. Firm in 11. Find your egg timer, wherever you are.">
+  <meta property="og:type" content="website">
+  <title>Egg, exactly. — A timer for every kind of day.</title>
+  <link rel="icon" type="image/svg+xml" href="assets/egg.svg">
+  <link rel="stylesheet" href="styles.css">
+  <noscript><style>.timer-presets,.timer-actions{display:none!important}#timer-message{display:none}</style></noscript>
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="brand" href="#" aria-label="Egg, exactly home"><img src="assets/egg.svg" width="34" height="40" alt="">egg, exactly<span class="brand-dot">.</span></a>
+    <nav aria-label="Main navigation"><a href="#collection">The apps <span class="nav-count">{{AVAILABLE_COUNT}}</span></a><a href="#method">The method</a><a class="nav-github" href="https://github.com/sumoward/egg-timer-site">On GitHub <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="tiny-sun" aria-hidden="true">✳</span> SMALL APPS. BETTER BREAKFASTS.</p>
+        <h1 id="hero-title">Good things<br>take <em>minutes.</em></h1>
+        <p class="hero-description">One simple egg timer. A whole collection of ways to use it. For your browser, your phone, and wherever the day takes you.</p>
+        <a class="button button-dark" href="#collection">Find your timer <span aria-hidden="true">↗</span></a>
+        <div class="hero-note"><span class="live-dot" aria-hidden="true"></span> {{AVAILABLE_COUNT}} apps ready to cook. More on the way.</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="art-caption">YOUR MORNING, SUNNY SIDE UP.</span>
+        <div class="plate"><div class="egg-half egg-back"><div class="yolk yolk-firm"></div></div><div class="egg-half egg-front"><div class="yolk"><span></span></div></div></div>
+        <span class="art-spark spark-one">✳</span><span class="art-spark spark-two">✳</span>
+        <div class="art-sticker">Not too soft.<br>Not too hard.<br><em>Just your kind.</em></div>
+        <div class="art-bottom"><span>6 / 8 / 11</span> minutes to your kind of perfect</div>
+      </div>
+    </section>
+    <div class="timing-ribbon" aria-label="Cooking times"><div class="wrap ribbon-inner"><span>ONE SIMPLE METHOD</span><span>Soft <b>6 min</b></span><i aria-hidden="true">✳</i><span>Medium <b>8 min</b></span><i aria-hidden="true">✳</i><span>Hard <b>11 min</b></span><span class="ribbon-last">+ 2 MIN ICE BATH</span></div></div>
+    <section id="collection" class="collection wrap" aria-labelledby="collection-title">
+      <div class="section-heading"><div><p class="eyebrow">THE COLLECTION</p><h2 id="collection-title">Same good egg.<br><em>A different home.</em></h2></div><p>A little timer for the tools you already use.<br>No account. No fuss. Just breakfast.</p></div>
+      <div class="app-grid">{{AVAILABLE_APPS}}</div>
+      <div class="coming-heading"><h3>Still in the kitchen.</h3><p>More ways to time your eggs. One little app at a time.</p></div>
+      <div class="coming-grid">{{COMING_APPS}}</div>
+    </section>
+    <section class="method-section" id="method" aria-labelledby="method-title"><div class="wrap">
+      <div class="section-heading"><div><p class="eyebrow">A LITTLE PREP. A BETTER EGG.</p><h2 id="method-title">Your eggs.<br><em>Your kind of perfect.</em></h2></div><p>Every app follows the same simple method.<br>Pick your centre. We'll keep the time.</p></div>
+      <div class="method-grid">
+        <div class="method-card"><span class="step-number">01 / PREP</span><h3>Start with a boil.</h3><p>Use large, fridge-cold eggs. Bring water to a boil, then gently lower them in. Keep a gentle boil and start your timer as the eggs go in.</p><span class="method-doodle" aria-hidden="true">≈ ≈ ≈</span></div>
+        <div class="method-card doneness-card"><span class="step-number">02 / COOK</span><h3>Find your middle.</h3><div class="doneness-row"><div><span class="mini-egg soft" aria-hidden="true"></span><b>Soft</b><span>6 minutes</span><small>Runny & golden</small></div><div><span class="mini-egg medium" aria-hidden="true"></span><b>Medium</b><span>8 minutes</span><small>A jammy centre</small></div><div><span class="mini-egg hard" aria-hidden="true"></span><b>Hard</b><span>11 minutes</span><small>Firm all the way</small></div></div></div>
+        <div class="method-card"><span class="step-number">03 / COOL</span><h3>Chill for two.</h3><p>Transfer your eggs straight into ice water for 2 minutes to stop the cooking. Start the separate ice-bath timer once they're in. Peel, season, enjoy.</p><span class="method-doodle ice-doodle" aria-hidden="true">❋</span></div>
+      </div>
+      <p class="method-footnote">A good starting point, not an exact science. Egg size, temperature, altitude and how you like your yolk can change the result.</p>
+    </div></section>
+    <section class="try-section wrap" aria-labelledby="try-title">
+      <div class="try-copy"><p class="eyebrow">GOT A MINUTE? OR SIX?</p><h2 id="try-title">A little taste<br><em>of the timer.</em></h2><p>Try a simple countdown right here. For background alerts and the full experience, pick one of the apps above.</p><p class="demo-caution">Keep this page open and your device awake. This preview shows an on-page alert only; it doesn't ring or notify you in the background.</p></div>
+      <div class="timer-preview" id="timer-preview"><p class="timer-label">HOW DO YOU LIKE YOURS?</p><div class="timer-presets" role="group" aria-label="Choose egg doneness"><button type="button" data-preset="soft" aria-pressed="true">Soft <span>6 min</span></button><button type="button" data-preset="medium" aria-pressed="false">Medium <span>8 min</span></button><button type="button" data-preset="hard" aria-pressed="false">Hard <span>11 min</span></button></div><div class="timer-readout" role="timer" aria-label="Time remaining"><span id="countdown">06:00</span></div><p id="timer-message" role="status">Lower your eggs into boiling water, then start.</p><div class="timer-actions"><button type="button" class="button button-dark" id="timer-start">Start cooking <span aria-hidden="true">→</span></button><button type="button" id="timer-reset" class="reset-button" hidden>Reset</button><button type="button" class="button button-ice" id="timer-ice" hidden>Start 2-min ice bath</button></div><noscript><p>Enable JavaScript to try the timer. The app links and cooking method work without it.</p></noscript></div>
+    </section>
+    <section class="closing wrap"><span aria-hidden="true">✳</span><p>Many little apps.<br><em>One very good breakfast.</em></p><a href="https://github.com/sumoward/egg-timer-site">Follow the collection on GitHub <span aria-hidden="true">↗</span></a></section>
+  </main>
+  <footer class="site-footer wrap"><a href="#" class="brand">egg, exactly.</a><p>A small project by Brian. Made for everyday mornings.</p><a href="https://buymeacoffee.com/sumoward">Buy me a coffee <span aria-hidden="true">↗</span></a></footer>
+</body>
+</html>
