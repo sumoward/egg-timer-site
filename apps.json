@@ -1,0 +1,35 @@
+[
+  {
+    "id": "chrome",
+    "name": "Chrome extension",
+    "platform": "For your browser",
+    "status": "available",
+    "description": "A little kitchen timer, right in your toolbar. Close the popup. Your eggs are still in good hands.",
+    "url": "https://github.com/sumoward/egg-timer-chrome",
+    "action": "Get the extension",
+    "note": "Install unpacked from GitHub · Not yet in the Chrome Web Store",
+    "image": "assets/chrome-ready.png",
+    "alt": "Real Chrome extension screenshot showing the soft, medium and hard presets and a six-minute timer"
+  },
+  {
+    "id": "android",
+    "name": "Android app",
+    "platform": "For your kitchen companion",
+    "status": "available",
+    "description": "Put the kettle on. Put your phone down. A native Android timer with background alerts and a separate ice-bath countdown.",
+    "url": "https://github.com/sumoward/egg-timer-android",
+    "action": "View the Android project",
+    "note": "Build an APK from source · Android 8.0+ · Not on Google Play",
+    "image": "assets/android-ready.png",
+    "alt": "Real Android app screenshot showing the egg timer running on an Android emulator"
+  },
+  { "id": "web", "name": "Installable web app", "platform": "Any browser. Any breakfast.", "status": "soon", "icon": "globe" },
+  { "id": "cli", "name": "Python command line", "platform": "Breakfast from your terminal.", "status": "soon", "icon": "terminal" },
+  { "id": "desktop", "name": "Desktop app", "platform": "A place on your desktop.", "status": "soon", "icon": "monitor" },
+  { "id": "ios", "name": "iOS app", "platform": "Made for your iPhone.", "status": "soon", "icon": "phone" },
+  { "id": "vscode", "name": "VS Code extension", "platform": "A little break between builds.", "status": "soon", "icon": "code" },
+  { "id": "bot", "name": "Chat bot", "platform": "A message when they're ready.", "status": "soon", "icon": "chat" },
+  { "id": "wear", "name": "Wear OS watch app", "platform": "Good timing, on your wrist.", "status": "soon", "icon": "watch" },
+  { "id": "voice", "name": "Voice assistant", "platform": "Hands busy? Just ask.", "status": "soon", "icon": "mic" },
+  { "id": "hardware", "name": "Raspberry Pi timer", "platform": "A small, real-world kitchen helper.", "status": "soon", "icon": "chip" }
+]
