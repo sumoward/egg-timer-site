@@ -41,9 +41,10 @@ reset.addEventListener('click', () => { timer = createTimer(timer.preset); rende
 ice.addEventListener('click', () => { timer = startIceBath(timer, Date.now()); render(); start.focus({ preventScroll: true }); });
 function update() {
   const previous = timer.status;
+  const wasOnStart = document.activeElement === start;
   timer = tick(timer, Date.now());
   render();
-  if (previous !== 'done' && timer.status === 'done') (timer.phase === 'cook' ? ice : reset).focus({ preventScroll: true });
+  if (wasOnStart && previous !== 'done' && timer.status === 'done') (timer.phase === 'cook' ? ice : reset).focus({ preventScroll: true });
 }
 setInterval(update, 250);
 document.addEventListener('visibilitychange', update);
