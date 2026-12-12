@@ -18,8 +18,8 @@
     "status": "available",
     "description": "Put the kettle on. Put your phone down. A native Android timer with background alerts and a separate ice-bath countdown.",
     "url": "https://github.com/sumoward/egg-timer-android",
-    "action": "Get the Android app",
-    "note": "APK from GitHub · Android 8.0+ · Not on Google Play",
+    "action": "View the Android project",
+    "note": "Build an APK from source · Android 8.0+ · Not on Google Play",
     "image": "assets/android-ready.png",
     "alt": "Real Android app screenshot showing the egg timer running on an Android emulator"
   },
