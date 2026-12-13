@@ -6,6 +6,7 @@ const message = document.querySelector('#timer-message');
 const start = document.querySelector('#timer-start');
 const reset = document.querySelector('#timer-reset');
 const ice = document.querySelector('#timer-ice');
+const recipeLink = document.querySelector('#timer-recipe-link');
 const presets = [...document.querySelectorAll('[data-preset]')];
 
 function render() {
@@ -29,6 +30,10 @@ function render() {
   reset.hidden = timer.status === 'ready';
   reset.textContent = timer.status === 'done' && isIce ? 'Cook another' : 'Reset';
   ice.hidden = !(timer.status === 'done' && !isIce);
+  if (recipeLink) {
+    recipeLink.href = `#recipes-${timer.preset}`;
+    recipeLink.textContent = `Ideas for ${timer.preset} eggs ↓`;
+  }
 }
 
 presets.forEach(button => button.addEventListener('click', () => {
