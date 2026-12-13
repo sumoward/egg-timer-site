@@ -1,5 +1,7 @@
 # Egg, exactly — the collection
 
+[![Pages](https://github.com/sumoward/egg-timer-site/actions/workflows/pages.yml/badge.svg)](https://github.com/sumoward/egg-timer-site/actions/workflows/pages.yml) [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
+
 A responsive, static showcase for Brian's egg timer series. Two apps are available: [Chrome](https://github.com/sumoward/egg-timer-chrome) (unpacked extension, not in the Chrome Web Store) and [Android](https://github.com/sumoward/egg-timer-android) (build an APK from source; no public APK download or Google Play listing yet). Nine more are marked coming soon, with no dead links or promised release dates.
 
 ## Run locally
