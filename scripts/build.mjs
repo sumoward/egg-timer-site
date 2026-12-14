@@ -27,7 +27,12 @@ const icons = {
 };
 const available = apps.filter(app => app.status === 'available');
 const coming = apps.filter(app => app.status === 'soon');
-const availableHTML = available.map(app => `<article class="app-card ${escape(app.id)}"><div class="app-visual"><div class="screenshot-frame"><img src="${escape(app.image)}" alt="${escape(app.alt)}" width="${app.id === 'chrome' ? 380 : 1080}" height="${app.id === 'chrome' ? 583 : 2400}" loading="lazy"></div><span class="visual-note" aria-hidden="true">${app.id === 'chrome' ? 'Right there.<br>In your toolbar.' : app.id === 'android' ? 'Less phone.<br>More breakfast.' : ''}</span></div><div class="app-content"><div class="card-meta"><span>${escape(app.platform)}</span><span class="availability"><span class="live-dot" aria-hidden="true"></span>Ready to cook</span></div><h3>${escape(app.name)}</h3><p>${escape(app.description)}</p><a class="app-link" href="${escape(app.url)}">${escape(app.action)}<span aria-hidden="true">↗</span></a><small>${escape(app.note)}</small></div></article>`).join('\n');
+const screenshotSizes = { chrome: [380, 583], android: [1080, 2400], desktop: [920, 751] };
+const availableHTML = available.map(app => {
+  const size = Object.hasOwn(screenshotSizes, app.id) ? screenshotSizes[app.id] : null;
+  const dimensions = size ? ` width="${size[0]}" height="${size[1]}"` : '';
+  return `<article class="app-card ${escape(app.id)}"><div class="app-visual"><div class="screenshot-frame"><img src="${escape(app.image)}" alt="${escape(app.alt)}"${dimensions} loading="lazy"></div><span class="visual-note" aria-hidden="true">${app.id === 'chrome' ? 'Right there.<br>In your toolbar.' : app.id === 'android' ? 'Less phone.<br>More breakfast.' : ''}</span></div><div class="app-content"><div class="card-meta"><span>${escape(app.platform)}</span><span class="availability"><span class="live-dot" aria-hidden="true"></span>Ready to cook</span></div><h3>${escape(app.name)}</h3><p>${escape(app.description)}</p><a class="app-link" href="${escape(app.url)}">${escape(app.action)}<span aria-hidden="true">↗</span></a><small>${escape(app.note)}</small></div></article>`;
+}).join('\n');
 const comingHTML = coming.map(app => `<article class="coming-card"><span class="app-icon" aria-hidden="true"><svg viewBox="0 0 24 24">${icons[app.icon] || icons.globe}</svg></span><h4>${escape(app.name)}</h4><p>${escape(app.platform)}</p><span class="coming-label">Coming soon</span></article>`).join('\n');
 let html = await readFile(path.join(root, 'index.html'), 'utf8');
 html = html.replaceAll('{{AVAILABLE_COUNT}}', String(available.length)).replace('{{AVAILABLE_APPS}}', availableHTML).replace('{{COMING_APPS}}', comingHTML);

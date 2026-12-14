@@ -2,7 +2,7 @@
 
 [![Pages](https://github.com/sumoward/egg-timer-site/actions/workflows/pages.yml/badge.svg)](https://github.com/sumoward/egg-timer-site/actions/workflows/pages.yml) [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 
-A responsive, static showcase for Brian's egg timer series. Two apps are available: [Chrome](https://github.com/sumoward/egg-timer-chrome) (unpacked extension, not in the Chrome Web Store) and [Android](https://github.com/sumoward/egg-timer-android) (build an APK from source; no public APK download or Google Play listing yet). Nine more are marked coming soon, with no dead links or promised release dates.
+A responsive, static showcase for Brian's egg timer series. Three apps are available: [Chrome](https://github.com/sumoward/egg-timer-chrome) (unpacked extension, not in the Chrome Web Store), [Android](https://github.com/sumoward/egg-timer-android) (build an APK from source; no public APK download or Google Play listing yet) and [Desktop](https://github.com/sumoward/egg-timer-desktop/releases/latest) (installers for Windows, macOS and Linux). Eight more are marked coming soon, with no dead links or promised release dates.
 
 ## Run locally
 
@@ -51,5 +51,6 @@ The Pages workflow tests, builds and uploads `dist/`, then deploys on pushes to 
 
 - `assets/chrome-ready.png`: unchanged from `sumoward/egg-timer-chrome`, `store/captures/01-ready.png`, commit `734e8b315d5f3bba16dda42940518e63279631f3`. MIT notice included as `assets/chrome-LICENSE.txt`.
 - `assets/android-ready.png`: real emulator screenshot, `27-cooking-paused.png`, from the [Android app's build session](https://app.devin.ai/sessions/4be08ab6c72148be8ba222d121c502df), build 4. The Android repository did not include screenshot assets at the time of this site build. This is a capture of that app, not a recreation or generated mockup.
+- `assets/desktop-ready.png`: screenshot of the actual [desktop app](https://github.com/sumoward/egg-timer-desktop) running on Linux, showing the timer ready to start.
 - The egg illustration and favicon are original SVG/CSS artwork, not app screenshots.
 - DM Sans and Libre Caslon Display are served locally, with SIL Open Font License notices included in `assets/`. No third-party requests, analytics, accounts or cookies are used by the site.
