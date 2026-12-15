@@ -54,3 +54,11 @@ The Pages workflow tests, builds and uploads `dist/`, then deploys on pushes to 
 - `assets/desktop-ready.png`: screenshot of the actual [desktop app](https://github.com/sumoward/egg-timer-desktop) running on Linux, showing the timer ready to start.
 - The egg illustration and favicon are original SVG/CSS artwork, not app screenshots.
 - DM Sans and Libre Caslon Display are served locally, with SIL Open Font License notices included in `assets/`. No third-party requests, analytics, accounts or cookies are used by the site.
+
+## Documentation
+
+- [Wiki](https://github.com/sumoward/egg-timer-site/wiki) — project notes and AI lessons learned.
+- [Contributing](CONTRIBUTING.md)
+- [Security](SECURITY.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- Licence: MIT — see [`LICENSE`](LICENSE).
