@@ -66,5 +66,5 @@ await rm(dist, { recursive: true, force: true });
 await mkdir(dist);
 await writeFile(path.join(dist, 'index.html'), html);
 await writeFile(path.join(dist, '.nojekyll'), '');
-for (const file of ['assets', 'styles.css', 'site.js', 'timer.js']) await cp(path.join(root, file), path.join(dist, file), { recursive: true });
+for (const file of ['assets', 'styles.css', 'site.js', 'timer.js', 'privacy.html', 'support.html']) await cp(path.join(root, file), path.join(dist, file), { recursive: true });
 console.log(`Built static site: ${available.length} available apps, ${coming.length} coming soon.`);

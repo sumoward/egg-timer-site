@@ -41,3 +41,9 @@ img{height:auto}
 .visual-placeholder{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;width:100%;height:100%;border:1px dashed var(--line);border-radius:12px;color:var(--muted)}
 .placeholder-icon svg{width:52px;height:52px;fill:none;stroke:var(--rust);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .placeholder-label{font-size:12px;font-weight:600;letter-spacing:.9px;text-transform:uppercase;color:var(--muted)}
+.site-footer nav{display:flex;flex-wrap:wrap;gap:16px;font-size:12px;color:var(--muted)}
+.info-page{max-width:720px;padding-block:36px 54px}
+.info-page h1{font-size:clamp(44px,8vw,72px);margin-bottom:24px}
+.info-page h2{font-size:32px;margin-top:32px}
+.info-page p+p,.info-page h2+p{margin-top:12px}
+.info-page a{text-decoration:underline;text-underline-offset:3px}
