@@ -48,6 +48,17 @@
     "alt": "Terminal capture of egg-exactly presets, detached soft-boil start, and running 06:00 status output"
   },
   {
+    "id": "egg-timer-rust",
+    "name": "Rust crate and CLI",
+    "platform": "Breakfast from your terminal.",
+    "status": "available",
+    "description": "A zero-dependency Rust library and terminal timer with deadline-based countdowns and a separate 2-minute ice bath.",
+    "url": "https://github.com/sumoward/egg-timer-rust",
+    "action": "View the Rust project",
+    "note": "Rust 1.75+ · Install from GitHub with Cargo · Not on crates.io",
+    "icon": "terminal"
+  },
+  {
     "id": "desktop",
     "name": "Desktop app",
     "platform": "A place on your desktop",
