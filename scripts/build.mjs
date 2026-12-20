@@ -27,7 +27,7 @@ const icons = {
 };
 const available = apps.filter(app => app.status === 'available');
 const coming = apps.filter(app => app.status === 'soon');
-const screenshotSizes = { chrome: [380, 583], android: [1080, 2400], desktop: [920, 751] };
+const screenshotSizes = { chrome: [380, 583], android: [1080, 2400], desktop: [920, 751], vscode: [1200, 800] };
 const availableHTML = available.map(app => {
   const size = Object.hasOwn(screenshotSizes, app.id) ? screenshotSizes[app.id] : null;
   const dimensions = size ? ` width="${size[0]}" height="${size[1]}"` : '';

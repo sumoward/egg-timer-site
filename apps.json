@@ -38,7 +38,18 @@
     "alt": "Linux desktop app showing the three doneness presets and a ready six-minute timer"
   },
   { "id": "ios", "name": "iOS app", "platform": "Made for your iPhone.", "status": "soon", "icon": "phone" },
-  { "id": "vscode", "name": "VS Code extension", "platform": "A little break between builds.", "status": "soon", "icon": "code" },
+  {
+    "id": "vscode",
+    "name": "VS Code extension",
+    "platform": "A little break between builds",
+    "status": "available",
+    "description": "A countdown in your status bar and an alert that waits until you dismiss it. Then a separate 2-minute ice bath.",
+    "url": "https://github.com/sumoward/egg-timer-vscode/releases/latest",
+    "action": "Download the extension",
+    "note": "Install the .vsix with code --install-extension · Not on the Marketplace",
+    "image": "assets/vscode-ready.png",
+    "alt": "VS Code showing the egg, exactly. extension counting down a soft-boil timer in the status bar"
+  },
   { "id": "bot", "name": "Chat bot", "platform": "A message when they're ready.", "status": "soon", "icon": "chat" },
   { "id": "wear", "name": "Wear OS watch app", "platform": "Good timing, on your wrist.", "status": "soon", "icon": "watch" },
   { "id": "voice", "name": "Voice assistant", "platform": "Hands busy? Just ask.", "status": "soon", "icon": "mic" },

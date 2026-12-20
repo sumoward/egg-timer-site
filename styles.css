@@ -35,6 +35,6 @@ img{height:auto}
 @media(max-width:950px){.recipe-grid{grid-template-columns:1fr}}
 @media(max-width:760px){.recipes-section{padding-block:44px 16px}}
 
-.desktop .app-visual{align-items:center;padding:21px;background:var(--paper)}
-.desktop .screenshot-frame{max-width:100%;border:1px solid var(--line);border-radius:8px}
-.desktop .screenshot-frame img{width:auto;height:auto;max-height:266px;margin-inline:auto}
+.desktop .app-visual,.vscode .app-visual{align-items:center;padding:21px;background:var(--paper)}
+.desktop .screenshot-frame,.vscode .screenshot-frame{max-width:100%;border:1px solid var(--line);border-radius:8px}
+.desktop .screenshot-frame img,.vscode .screenshot-frame img{width:auto;height:auto;max-height:266px;margin-inline:auto}
