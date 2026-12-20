@@ -47,6 +47,8 @@ The optional on-page timer preview supports preset selection, start, pause/resum
 
 The Pages workflow tests, builds and uploads `dist/`, then deploys on pushes to `main`. In GitHub repository **Settings → Pages → Build and deployment**, choose **GitHub Actions** as the source. The expected URL is https://sumoward.github.io/egg-timer-site/ (only live after a successful deployment). All assets use relative paths for project Pages hosting.
 
+`privacy.html` is staged in source only. When publication is approved, add it to the copy list in `scripts/build.mjs`, add a footer link in `index.html`, and verify https://sumoward.github.io/egg-timer-site/privacy.html anonymously after deploy and before entering that URL in any store. For Google Play, also add a link or policy text inside each app and confirm the policy has an appropriate privacy contact.
+
 ## Real screenshots and assets
 
 - `assets/chrome-ready.png`: unchanged from `sumoward/egg-timer-chrome`, `store/captures/01-ready.png`, commit `734e8b315d5f3bba16dda42940518e63279631f3`. MIT notice included as `assets/chrome-LICENSE.txt`.
