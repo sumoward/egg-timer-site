@@ -2,7 +2,19 @@
 
 [![Pages](https://github.com/sumoward/egg-timer-site/actions/workflows/pages.yml/badge.svg)](https://github.com/sumoward/egg-timer-site/actions/workflows/pages.yml) [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 
-A responsive, static showcase for my **egg, exactly.** timer series. All eleven apps are available: [Chrome](https://github.com/sumoward/egg-timer-chrome) (unpacked extension, not in the Chrome Web Store), [Android](https://github.com/sumoward/egg-timer-android) (build an APK from source; no public APK download or Google Play listing yet), [Installable web app](https://sumoward.github.io/egg-timer-web/) (offline-capable PWA on GitHub Pages, source at [sumoward/egg-timer-web](https://github.com/sumoward/egg-timer-web)), [Python CLI](https://github.com/sumoward/egg-timer-cli) (`pip install egg-exactly`, zero dependencies), [Desktop](https://github.com/sumoward/egg-timer-desktop/releases/latest) (installers for Windows, macOS and Linux), [iOS](https://github.com/sumoward/egg-timer-ios) (build from source in Xcode 15+ on macOS with XcodeGen; not on the App Store), [VS Code](https://github.com/sumoward/egg-timer-vscode/releases/latest) (`.vsix` from GitHub releases, not on the Marketplace), [Chat bot](https://github.com/sumoward/egg-timer-bot) (Slack, Discord and zero-token local CLI simulator), [Wear OS](https://github.com/sumoward/egg-timer-wear) (build from source with Gradle and sideload via `adb`; not on Google Play), [Voice assistant](https://github.com/sumoward/egg-timer-voice) (Web Speech API browser UI and Alexa/Google webhooks) and [Raspberry Pi](https://github.com/sumoward/egg-timer-hardware) (GPIO driver and zero-hardware terminal simulator).
+A responsive, static showcase for my **egg, exactly.** timer series. All twelve apps are available: [Chrome](https://github.com/sumoward/egg-timer-chrome) (unpacked extension, not in the Chrome Web Store), [Android](https://github.com/sumoward/egg-timer-android) (build an APK from source; no public APK download or Google Play listing yet), [Installable web app](https://sumoward.github.io/egg-timer-web/) (offline-capable PWA on GitHub Pages, source at [sumoward/egg-timer-web](https://github.com/sumoward/egg-timer-web)), [Python CLI](https://github.com/sumoward/egg-timer-cli) (`pip install egg-exactly`, zero dependencies), [Desktop](https://github.com/sumoward/egg-timer-desktop/releases/latest) (installers for Windows, macOS and Linux), [iOS](https://github.com/sumoward/egg-timer-ios) (build from source in Xcode 15+ on macOS with XcodeGen; not on the App Store), [VS Code](https://github.com/sumoward/egg-timer-vscode/releases/latest) (`.vsix` from GitHub releases, not on the Marketplace), [Chat bot](https://github.com/sumoward/egg-timer-bot) (Slack, Discord and zero-token local CLI simulator), [Wear OS](https://github.com/sumoward/egg-timer-wear) (build from source with Gradle and sideload via `adb`; not on Google Play), [Voice assistant](https://github.com/sumoward/egg-timer-voice) (Web Speech API browser UI and Alexa/Google webhooks), [Raspberry Pi](https://github.com/sumoward/egg-timer-hardware) (GPIO driver and zero-hardware terminal simulator) and [Ruby gem](https://github.com/sumoward/egg-timer-ruby) (Ruby library and CLI, installed from source).
+
+## Install the Ruby gem
+
+Requires Ruby 3.1 or newer. The gem is not published to RubyGems.
+
+```sh
+git clone https://github.com/sumoward/egg-timer-ruby.git
+cd egg-timer-ruby
+gem build egg-timer-ruby.gemspec
+gem install --local ./egg-timer-ruby-0.1.0.gem
+egg-timer-ruby soft
+```
 
 ## Run locally
 
@@ -59,6 +71,7 @@ The Pages workflow tests, builds and uploads `dist/`, then deploys on pushes to 
 - `assets/voice-ready.png`: unchanged from `sumoward/egg-timer-voice`, `docs/voice-ready.png` (PR #1, commit `6987cc577a568c922e5e6178ce1d5d5ba4427882`), a headless Chrome screenshot of the Voice Assistant browser UI.
 - `assets/hardware-ready.png`: unchanged from `sumoward/egg-timer-hardware`, `docs/hardware-ready.png` (PR #1, commit `2a5ee6f5b0c755e6cc7993330614daa3fbb08f05`), capturing the Raspberry Pi hardware terminal simulator in ready state.
 - The iOS (`sumoward/egg-timer-ios`) and Wear OS (`sumoward/egg-timer-wear`) cards intentionally use an icon placeholder rather than a generated mockup because neither repository includes a device or simulator capture yet.
+- The Ruby gem (`sumoward/egg-timer-ruby`) card uses the built-in terminal icon rather than a generated screenshot.
 - The egg illustration and favicon are original SVG/CSS artwork, not app screenshots.
 - DM Sans and Libre Caslon Display are served locally, with SIL Open Font License notices included in `assets/`. No third-party requests, analytics, accounts or cookies are used by the site.
 

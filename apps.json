@@ -128,5 +128,16 @@
     "note": "Python 3.11+ · pip install -e . for terminal simulator, or .[hardware] on Raspberry Pi",
     "image": "assets/hardware-ready.png",
     "alt": "egg, exactly. Raspberry Pi hardware simulator in ready state showing Soft 6m preset, 06:00 countdown, GPIO LED and piezo buzzer outputs, and tactile button map"
+  },
+  {
+    "id": "ruby",
+    "name": "Ruby gem",
+    "platform": "For your terminal or Ruby project",
+    "status": "available",
+    "description": "A Ruby library and terminal timer with soft, medium and hard presets, a repeating bell and a separate 2-minute ice bath.",
+    "url": "https://github.com/sumoward/egg-timer-ruby",
+    "action": "View the Ruby gem project",
+    "note": "Ruby 3.1+ · Build with gem build, install with gem install --local, then run egg-timer-ruby soft · Not on RubyGems",
+    "icon": "terminal"
   }
 ]
